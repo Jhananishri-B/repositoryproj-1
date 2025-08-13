@@ -1,0 +1,12 @@
+prefix=d:/project/venv/Library
+exec_prefix=d:/project/venv/Library
+libdir=d:/project/venv/Library/lib
+includedir=d:/project/venv/Library/include
+
+Name: libzmq
+Description: 0MQ c++ library
+Version: 4.3.5
+Libs: -L${libdir} -lzmq
+Libs.private: 
+Requires.private: 
+Cflags: -I${includedir} 
